@@ -1521,3 +1521,6 @@ a { color: var(--link); }
   .hero__content .hero__title { font-size: 10.6vw; }
   .hero__title span { white-space: normal; }
 }
+/* Homepage: "What we do" kicker, and the founder line moved to the close */
+.what__kicker { font-family: var(--sans); font-weight: 600; font-size: clamp(19px, 1.8vw, 24px); line-height: 1.3; letter-spacing: -0.01em; color: var(--ink); margin: 0 0 14px; max-width: 34ch; }
+.founder-line--close { text-align: center; max-width: 640px; margin: 48px auto 0; }
