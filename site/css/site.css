@@ -737,7 +737,7 @@ a:hover { color: var(--link-hover); }
 @media (max-width: 400px) {
   .nav { padding-left: 12px; padding-right: 6px; }
   .logo { width: 30px; height: 30px; }
-  .nav__links a { padding: 8px 4px !important; font-size: 11px !important; letter-spacing: 0.05em !important; }
+  .nav__links a { padding: 8px 3px !important; font-size: 9.5px !important; letter-spacing: 0.02em !important; }
 }
 @media (max-width: 860px) {
   .thesis__lower, .teaser { grid-template-columns: 1fr; gap: 36px; }
@@ -1269,3 +1269,258 @@ h1, h2, h3, .section-title, .what__lede, .cta__line { text-wrap: balance; }
 }
 .footer__tel { color: inherit; text-decoration: none; margin-left: 10px; border-bottom: 1px solid var(--rule); }
 .footer__tel:hover { color: var(--ink-850); border-color: var(--ink-750); }
+
+/* =====================================================================
+   BLUE DOT DESIGN SYSTEM (2026-12-02)
+   High-octane editorial: paper + night worlds, signal blue used sparingly.
+   Anybody (display, ALL-CAPS) · Be Vietnam Pro (body) · JetBrains Mono
+   (labels, data). Sharp 0px corners, flat depth, hairlines, grayscale
+   photography under an editorial scrim. This layer overrides everything
+   above it; earlier layers are kept for layout.
+   ===================================================================== */
+:root {
+  --ivory:        #F7F9FC;
+  --ink:          #12161C;
+  --blue:         #0B5FFF;
+  --blue-bright:  #3D8BFF;
+  --blue-deep:    #06234D;
+
+  --page-bg:      #F7F9FC;
+  --paper:        #FFFFFF;
+  --paper-mid:    #EAEEF3;
+  --nav-bg:       #F7F9FC;
+  --rule:         #E2E6EA;
+  --rule-strong:  #94A3AC;
+  --nav-active:   #EAEEF3;
+
+  --ink-900:      #0C0F14;
+  --ink-850:      #12161C;
+  --ink-800:      #1A1F27;
+  --ink-750:      #232A36;
+  --ink-700:      #2E3643;
+  --ink-600:      #3F4A57;
+  --ink-500:      #51606E;
+  --ink-450:      #66737F;
+  --ink-400:      #8A97A3;
+
+  --mark:         rgb(11 95 255 / 0.16);
+  --link:         #0B5FFF;
+  --link-hover:   #06234D;
+  --btn-bg:       #12161C;
+  --btn-fg:       #FFFFFF;
+  --hero-caption: rgb(255 255 255 / 0.72);
+
+  --dark-bg:      #070A10;
+  --dark-card:    #171C26;
+  --dark-ink:     #FFFFFF;
+  --dark-muted:   rgb(255 255 255 / 0.62);
+  --dark-rule:    rgb(255 255 255 / 0.12);
+
+  --display: 'Anybody', 'Arial Narrow', system-ui, sans-serif;
+  --sans:    'Be Vietnam Pro', system-ui, sans-serif;
+  --serif:   'Be Vietnam Pro', system-ui, sans-serif;   /* long-form text that used the old serif */
+  --mono:    'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --ease:    cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body { background: var(--page-bg); color: var(--ink-800); font-family: var(--sans); }
+::selection { background: var(--blue); color: #fff; }
+
+/* Sharp, flat: no rounded corners except the small status dots */
+*, *::before, *::after { border-radius: 0 !important; }
+.evolve__stage::before, .tier__gets li::before, .hero__sub::before { border-radius: 50% !important; }
+
+/* ---------- Display type: Anybody, ALL-CAPS, tight ---------- */
+.hero__title, .statement, .what__lede, .section-title, .thesis__title, .teaser__title,
+.journal-title, .article-title, .work-head__title, .cta__line, .opener, .band__line p,
+.fix__title, .tier__name, .offer .tier__name, .project__name, .bench__name, .step__title,
+.work-next__name, .evolve__name, .nots h3, .svc-demo__name, .note-row__title, .flow__name,
+.vault__grid h3, .work-why__list strong, .svc-nots strong, .duties__col strong,
+.lesson-list b, .ledger__outcome, .chapter h2, .chapter h3, .article-body h3, .demo h3 {
+  font-family: var(--display);
+  font-style: normal;
+  font-stretch: 100%;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+  line-height: 1.0;
+  color: var(--ink);
+}
+.hero__title { font-weight: 900; color: #fff; letter-spacing: -0.04em; line-height: 0.94; text-shadow: 0 10px 30px rgb(0 0 0 / 0.6); }
+.hero__content .hero__title { font-size: min(92px, 7.2vw); }
+.statement { line-height: 1.02; }
+.section-title { font-size: clamp(30px, 3.6vw, 46px); letter-spacing: -0.03em; }
+.what__lede--big { font-size: clamp(38px, 4.8vw, 62px); font-weight: 800; letter-spacing: -0.035em; line-height: 0.98; }
+.work-head__title, .journal-title, .article-title { font-size: clamp(36px, 5.4vw, 68px); line-height: 0.98; }
+.article-title--note { font-size: clamp(32px, 4.4vw, 54px); }
+
+/* Card and item names: smaller, still caps */
+.fix__title { font-size: clamp(20px, 1.7vw, 24px); letter-spacing: -0.01em; line-height: 1.08; }
+.tier__name, .offer .tier__name { font-size: clamp(19px, 1.6vw, 22px); letter-spacing: -0.01em; line-height: 1.1; }
+.project__name, .bench__name, .step__title, .work-next__name, .evolve__name, .nots h3,
+.svc-demo__name, .flow__name, .vault__grid h3, .work-why__list strong, .svc-nots strong,
+.duties__col strong, .lesson-list b, .demo h3 { font-size: 18px; letter-spacing: -0.01em; line-height: 1.12; }
+.note-row__title { font-size: clamp(22px, 2.2vw, 30px); letter-spacing: -0.02em; line-height: 1.04; }
+.ledger__outcome { font-size: 17px; letter-spacing: -0.01em; line-height: 1.2; }
+.offer .tier__name { color: #fff; }
+
+/* Prices: the loudest numbers on the page */
+.tier__amount, .offer .tier__amount { font-family: var(--display); font-weight: 900; font-style: normal; letter-spacing: -0.03em; }
+.offer .tier__per { font-family: var(--mono); font-size: 13px; letter-spacing: 0.08em; color: var(--dark-muted); }
+
+/* Long-form ledes and decks: body face, no italics */
+.what__sub, .journal-intro, .article-dek, .work-head__lede, .work-proof__cap, .work-evolve__lede,
+.offer__sub, .svc-offer__thesis, .founder-line, .duties__note, .teaser__dek, .notes__intro {
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--ink-500);
+}
+.journal-intro, .article-dek, .work-head__lede, .offer__sub, .what__sub { font-size: clamp(17px, 1.5vw, 20px); line-height: 1.55; }
+.work-proof__cap, .work-evolve__lede, .svc-offer__thesis { font-size: 19px; line-height: 1.5; color: var(--ink-700); }
+.offer__sub { color: var(--dark-muted); }
+.founder-line { font-size: 17px; }
+
+/* Pull quotes: display face, sentence case, blue rule */
+.pull, .quote blockquote p {
+  font-family: var(--display);
+  font-style: normal;
+  font-weight: 800;
+  text-transform: none;
+  letter-spacing: -0.01em;
+  line-height: 1.22;
+  color: var(--ink);
+}
+.pull { border-left: 2px solid var(--blue); padding-left: 28px; }
+
+/* FAQ questions and link lists: body face, semibold */
+.faq__item summary, .note-links__a { font-family: var(--sans); font-weight: 600; font-size: clamp(17px, 1.5vw, 20px); letter-spacing: -0.005em; color: var(--ink); }
+.faq__item summary::after { font-family: var(--mono); color: var(--blue); }
+
+/* Drop cap: off */
+.article-body > p:first-child::first-letter { font-family: inherit; font-size: inherit; float: none; line-height: inherit; margin: 0; padding: 0; color: inherit; }
+
+/* ---------- Labels: JetBrains Mono, caps, wide tracking ---------- */
+.nav__links a, .eyebrow, .btn, .hero__sub, .hero__caption, .hero__scroll, .text-link,
+.fig figcaption, .ledger__head, .tier__step, .teaser__kicker, .band__line .band__stamp,
+.footer p, .founder-line a, .fix__go, .tier__action, .project__tag, .quote figcaption,
+.article-dateline, .plate figcaption, .article-body h2, .sources p, .demo__go, .bench__status,
+.work-meta dt, .work-note__tag, .step__no, .work-next__no, .work-proof__h, .evolve__status,
+.offer .tier__from, .offer .tier__term, .tier__btn, .tier__gets-h, .note-row__from,
+.note-links p, .flow__who, .duties__h, .tier__no, .offer .tier__no, .note-row__no,
+.flow__step::before, .photo__label {
+  font-family: var(--mono);
+  font-stretch: 100%;
+  font-style: normal;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+}
+.eyebrow { font-size: 11px; letter-spacing: 0.22em; color: var(--ink-500); }
+.eyebrow::first-letter { color: inherit; }
+.nav__links a { font-size: 11px; letter-spacing: 0.18em; color: var(--ink-500); }
+.nav__links a:hover, .nav__links a[aria-current] { color: var(--ink); }
+.text-link, .fix__go, .demo__go, .founder-line a { font-size: 11px; color: var(--blue); }
+.tier__no, .offer .tier__no, .note-row__no, .step__no, .work-next__no { font-size: 12px; letter-spacing: 0.1em; color: var(--blue); }
+.footer p { font-size: 11px; letter-spacing: 0.12em; }
+.footer .footer__credit { font-family: var(--sans); text-transform: none; letter-spacing: 0; font-weight: 400; font-size: 12px; color: var(--ink-400); }
+.footer__tel { color: var(--blue); }
+.article-body h2 { font-size: 12px; color: var(--blue); }
+.footer__name { color: var(--ink); }
+
+/* ---------- Wordmark (replaces the dot logo) ---------- */
+.logo.wordmark {
+  width: auto; height: auto; background: none; border: 0; box-shadow: none;
+  font-family: var(--display); font-weight: 900; font-size: 18px; letter-spacing: 0.08em;
+  color: var(--ink); text-decoration: none; line-height: 1; display: inline-flex; align-items: center;
+}
+.logo.wordmark::before, .logo.wordmark::after { content: none; display: none; }
+.logo.wordmark:hover { transform: none; color: var(--ink); }
+.wordmark__sl { color: var(--blue); margin: 0 0.04em; }
+
+/* ---------- Nav ---------- */
+.nav { background: var(--page-bg); border-bottom: 1px solid var(--rule); box-shadow: none; }
+.nav--scrolled { box-shadow: none; border-bottom-color: var(--rule); }
+.nav__links a[href$="#contact"] { border: 1px solid var(--ink); padding: 10px 16px; color: var(--ink); transition: background 0.3s var(--ease), color 0.3s var(--ease); }
+.nav__links a[href$="#contact"]:hover { background: var(--ink); color: #fff; }
+
+/* ---------- Buttons ---------- */
+.btn, .tier__btn {
+  font-size: 12px; letter-spacing: 0.18em; padding: 15px 26px;
+  background: var(--ink); color: #fff; border: 1px solid var(--ink); box-shadow: none;
+  transition: filter 0.3s var(--ease), background 0.3s var(--ease), color 0.3s var(--ease), transform 0.15s var(--ease);
+}
+.btn:hover { background: var(--blue); border-color: var(--blue); color: #fff; transform: none; }
+.btn:active, .tier__btn:active { transform: scale(0.98); }
+.offer .tier__btn { background: transparent; color: #fff; border: 1px solid rgb(255 255 255 / 0.4); }
+.offer .tier__btn:hover { background: rgb(255 255 255 / 0.12); }
+.cta .btn, .btn--accent { background: var(--blue-bright); border-color: var(--blue-bright); box-shadow: 0 4px 20px rgb(11 95 255 / 0.3); }
+.cta .btn:hover { filter: brightness(1.08); background: var(--blue-bright); }
+
+/* ---------- Links ---------- */
+a { color: var(--link); }
+.body-text a, .article-body a, .chapter a { color: var(--blue); text-decoration-color: rgb(11 95 255 / 0.35); }
+.body-text a:hover, .article-body a:hover, .chapter a:hover { color: var(--blue-deep); }
+
+/* ---------- Photography: desaturated, editorial scrim ---------- */
+.photo img { filter: grayscale(0.35) contrast(1.1) brightness(0.78); }
+.hero__tint { background: linear-gradient(180deg, rgb(7 10 16 / 0.40) 0%, rgb(7 10 16 / 0.18) 45%, rgb(7 10 16 / 0.88) 100%); }
+.band--closing .band__line, .band .band__line { background: linear-gradient(180deg, rgb(7 10 16 / 0.35) 0%, rgb(7 10 16 / 0.85) 100%); text-shadow: 0 10px 30px rgb(0 0 0 / 0.6); }
+.band__line p { color: #fff; }
+.hero__sub, .hero__caption, .hero__scroll { color: rgb(255 255 255 / 0.72); font-size: 11px; }
+.hero__city, .hero__sep { color: inherit; }
+
+/* ---------- Surfaces: hairlines, tonal layers, no shadows ---------- */
+.project, .plate, .teaser__art, .exhibit__stage, .work-next__link, .flow__step--you,
+.duties__col, .plate--shot-small {
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--rule);
+}
+.work-next__link:hover { box-shadow: inset 0 0 0 1px var(--ink); transform: none; }
+.demo, .demo:hover { background: none; box-shadow: none; transform: none; }
+.duties__col--system { background: var(--dark-bg); box-shadow: none; }
+
+/* ---------- Night world: the pricing band and dark sections ---------- */
+.offer, .exhibit--dark, .cta--large, .band--founder { background-color: var(--dark-bg); }
+.offer .tier { background: var(--dark-card); border-color: var(--dark-rule); box-shadow: inset 0 0 0 1px var(--dark-rule); }
+.offer .tier:hover { background: #1D2330; border-color: rgb(255 255 255 / 0.28); transform: translateY(-3px); }
+.offer .section-title, .offer .offer__title { color: #fff; }
+.offer .eyebrow, .eyebrow--light { color: var(--dark-muted); }
+.offer .tier__amount { color: #fff; }
+.offer .tier__gets li, .offer .tier__desc { color: rgb(255 255 255 / 0.82); }
+.offer .tier__note { color: rgb(255 255 255 / 0.5); }
+.tier__gets li::before { background: var(--blue-bright); }
+.offer .promises strong, .promises b { color: #fff; }
+
+/* Closing call to action */
+.cta__line { font-size: clamp(30px, 3.8vw, 48px); line-height: 1.0; }
+
+/* Motion: deliberate, no bounce */
+.reveal, .reveal-item { transition-timing-function: var(--ease); }
+
+/* Night-world headings stay light */
+.thesis .thesis__title, .cta--large .cta__line, .exhibit--dark h2, .exhibit--dark h3,
+.band .band__line p, .duties__col--system strong, .duties__col--system h3 { color: #fff; }
+/* Long statements read in sentence case; caps are for short headlines */
+.statement { text-transform: none; letter-spacing: -0.025em; line-height: 1.12; }
+.footer .footer__credit { color: var(--ink-450); }
+.cta--large .body-text, .cta--large p:not(.cta__line) { color: var(--dark-muted); }
+.exhibit--dark .step__title { color: #fff; }
+.exhibit--dark .step__text { color: rgb(255 255 255 / 0.7); }
+@media (max-width: 760px) {
+  .logo.wordmark { font-size: 15px; letter-spacing: 0.04em; }
+  .nav__links { gap: 0; }
+  .nav__links a { font-size: 9.5px; letter-spacing: 0.02em; padding: 8px 4px; }
+  .nav__links a[href$="#contact"] { border: 0; padding: 8px 4px; color: var(--blue); }
+}
+@media (max-width: 359px) {
+  .nav__links a[href$="approach.html"] { display: none; }
+}
+@media (max-width: 760px) {
+  .hero__content .hero__title { font-size: 10.6vw; }
+  .hero__title span { white-space: normal; }
+}
+/* Homepage: "What we do" kicker, and the founder line moved to the close */
+.what__kicker { font-family: var(--sans); font-weight: 600; font-size: clamp(19px, 1.8vw, 24px); line-height: 1.3; letter-spacing: -0.01em; color: var(--ink); margin: 0 0 14px; max-width: 34ch; }
+.founder-line--close { text-align: center; max-width: 640px; margin: 48px auto 0; }
