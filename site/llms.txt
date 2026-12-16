@@ -15,6 +15,19 @@ Prices are published. Scope and timing are stated up front, and clients can stop
 - [Fractional AI Implementation Lead](https://bluedotdallas.com/services/ai-implementation-lead.html): $5,000 a month, about one day a week embedded with the team; includes a quarterly AI policy review. 3-month minimum, then 30 days' notice. AI tool fees are paid directly to vendors.
 - [Other engagements](https://bluedotdallas.com/approach.html#other): AI Use Policy Pack ($1,500, fixed), Fractional AI Officer, and an Enterprise AI Roadmap.
 
+## Learn: AI coaching and workshops
+
+For individuals and teams building their own AI skills. Prices are published and paid online; no discovery call. Every option includes Blue Dot Hub: learning paths, reusable skills and prompts that work with whichever AI you use, assistants, and a Q&A hub.
+
+- [AI Starter Session](https://bluedotdallas.com/learn/index.html#starter-session): $249. 90 minutes, one on one, in person in Dallas–Fort Worth or on a screen share. AI set up for your actual job, five reusable prompts, a written cheat sheet within 24 hours. Includes 6 months of Blue Dot Hub. Available as a gift.
+- [Be the AI Person at Work](https://bluedotdallas.com/learn/index.html#ai-person-at-work): $795. Four one-on-one sessions over four weeks; one real work project automated by the end; text support between sessions. Includes 6 months of Blue Dot Hub. Available as a gift.
+- [Team AI Workshop](https://bluedotdallas.com/learn/index.html#team-workshop): $2,500. Half a day, up to 15 people, on the team's own work, with a follow-up office hour. Includes a team space in Blue Dot Hub for 90 days.
+- [Gift certificates](https://bluedotdallas.com/learn/gift.html): the buyer gets a printable certificate with a gift code at checkout; the recipient books within twelve months at https://bluedotdallas.com/learn/redeem.html.
+
+## Implementation
+
+The underlying technology is ready for client engagements. Core capabilities are available now; additional modules are targeted for controlled rollout to designated users within two implementation sprints, with fully implemented production paths within one quarter, depending on agreed scope and organizational requirements. Clients move as fast as they are prepared to go; preparation sprints are available. The software is configured and implemented specifically for each organization, and that work is scoped and priced before it starts.
+
 ## Working builds (demos)
 
 - [Traceable Metrics](https://bluedotdallas.com/work/traceable-metrics.html): construction cost dashboard where every number opens to its records, approvals, documents and timing. Built in ICARUS, Blue Dot's operational software platform.
@@ -27,7 +40,7 @@ Each demo page lists what is built and what is not yet.
 ## About
 
 - [Approach](https://bluedotdallas.com/approach.html): how Blue Dot works and what it is not.
-- [The founder journey](https://bluedotdallas.com/founder.html): from wealth management and accounting operations to building the tools.
+- [The founder journey](https://bluedotdallas.com/founder.html): Laura Smiddy, founder. From wealth management and accounting operations to building the tools.
 - [Journal](https://bluedotdallas.com/journal/index.html): Build Notes (one decision at a time from builds that run: approval vs. payment, stating gaps instead of filling them, phone verification before payment, reproducible compliance documents) and The Texas Address (Texas technology history).
 
 ## Contact

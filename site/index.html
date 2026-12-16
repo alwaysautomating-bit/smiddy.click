@@ -23,9 +23,10 @@
 <link rel="preload" as="image" href="images/skyline.jpg" fetchpriority="high">
 <link rel="stylesheet" href="css/site.css">
 <script src="js/site.js" defer></script>
+<script src="js/offers.js" defer></script>
 <link rel="canonical" href="https://bluedotdallas.com/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Blue Dot Technology","url":"https://bluedotdallas.com/","description":"Practical AI, automation, and custom software for operations teams. Built, based and serviced in Dallas.","areaServed":"Dallas–Fort Worth, Texas","address":{"@type":"PostalAddress","addressLocality":"Dallas","addressRegion":"TX","addressCountry":"US"},"makesOffer":[{"@type":"Offer","name":"AI Opportunity Session","price":"995","priceCurrency":"USD"},{"@type":"Offer","name":"Workflow Sprint","description":"From $4,500, fixed scope"},{"@type":"Offer","name":"Fractional AI Implementation Lead","description":"From $5,000 per month"}],"telephone":"+1-972-638-9031"}
+{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://bluedotdallas.com/#org","name":"Blue Dot Technology","founder":{"@id":"https://bluedotdallas.com/founder.html#founder"},"url":"https://bluedotdallas.com/","description":"Practical AI, automation, and custom software for operations teams. Built, based and serviced in Dallas.","areaServed":"Dallas–Fort Worth, Texas","address":{"@type":"PostalAddress","addressLocality":"Dallas","addressRegion":"TX","addressCountry":"US"},"makesOffer":[{"@type":"Offer","name":"AI Opportunity Session","price":"995","priceCurrency":"USD"},{"@type":"Offer","name":"Workflow Sprint","description":"From $4,500, fixed scope"},{"@type":"Offer","name":"Fractional AI Implementation Lead","description":"From $5,000 per month"}],"telephone":"+1-972-638-9031"}
 </script>
 </head>
 <body>
@@ -33,6 +34,7 @@
 <nav class="nav" aria-label="Main">
   <a class="logo wordmark" href="index.html" aria-label="Blue Dot Technology — home">BLUE<span class="wordmark__sl" aria-hidden="true">//</span>DOT</a>
   <div class="nav__links">
+    <a href="learn/index.html">LEARN</a>
     <a href="services/index.html">SERVICES</a>
     <a href="approach.html">APPROACH</a>
     <a href="founder.html">STORY</a>
@@ -42,6 +44,13 @@
 </nav>
 
 <main>
+  <!-- Seasonal: Christmas 2026. Shown 16-25 Dec (US Central) by js/offers.js, removed from the page after; hidden without JavaScript. Delete this block in the first update after 26 Dec. -->
+  <aside class="season-banner" data-season="christmas-2026" hidden aria-label="Christmas gift offer">
+    <div class="season-banner__inner wrap wrap--wide">
+      <p class="season-banner__line"><b>Give the gift of AI.</b> One-on-one coaching from $249. Printable certificate at checkout. Shipping deadline: none.</p>
+      <a href="learn/gift.html">GIVE A SESSION →</a>
+    </div>
+  </aside>
   <!-- Opening: one photograph, two lines of type -->
   <section class="hero">
     <figure class="photo">
@@ -84,7 +93,7 @@
         <p class="fix__desc">Custom applications, connected data, and controls that catch mistakes before they cost you.</p>
         <span class="fix__go">HOW WE BUILD →</span>
       </a>
-      <a class="fix" href="approach.html#beginner">
+      <a class="fix" href="learn/index.html">
         <h3 class="fix__title">Enable your people.</h3>
         <p class="fix__desc">Practical AI training, internal builders, and hands-on help putting it to work.</p>
         <span class="fix__go">HOW WE TEACH →</span>
