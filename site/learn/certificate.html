@@ -50,7 +50,7 @@
   (function () {
     var p = new URLSearchParams(location.search);
     var code = p.get('code') || '';
-    var names = { 'starter-session': 'one AI Starter Session (90 minutes)', 'ai-person-at-work': 'Be the AI Person at Work (four sessions)' };
+    var names = { 'starter-session': 'one AI Starter Session (90 minutes)', 'ai-person-at-work': 'Four Weeks of Finding Out (four sessions)' };
     if (!/^cs_[A-Za-z0-9_]{10,}$/.test(code)) return;
     document.getElementById('cert-code').textContent = code.slice(-12).toUpperCase();
     if (names[p.get('offer')]) document.getElementById('cert-offer').textContent = names[p.get('offer')];
