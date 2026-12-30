@@ -43,84 +43,154 @@
     <p class="journal-intro">Stories about how work gets done in Texas, and how it gets better.</p>
   </header>
 
-  <section id="build-notes" class="wrap wrap--wide notes" aria-labelledby="notes-title">
-    <p class="eyebrow">BUILD NOTES</p>
-    <h2 id="notes-title" class="section-title">How the tools get built, one decision at a time.</h2>
-    <div class="notes__intro">
-      <p>You've probably been promised a lot by software that didn't deliver. These notes skip the promises. Each one takes a single decision from a build that runs, explains it in plain language, and links to the working demo so you can check.</p>
-      <p>I started building with a small invoice parser, mostly to learn how the pieces fit together. These notes are what I've learned since.</p>
+  <section id="stories" class="stories" aria-labelledby="stories-title">
+    <div class="stories__head wrap wrap--wide">
+      <div>
+        <p class="eyebrow eyebrow--light">BUILD NOTES &amp; THE TEXAS ADDRESS</p>
+        <h2 id="stories-title" class="stories__title">How the tools get built, one decision at a time.</h2>
+        <p class="stories__intro">Each note takes a single decision from a build that runs, explains it in plain language, and links to the working demo so you can check.</p>
+      </div>
+      <div class="stories__nav" hidden>
+        <button type="button" class="stories__btn" data-dir="-1" aria-label="Previous stories">←</button>
+        <button type="button" class="stories__btn" data-dir="1" aria-label="Next stories">→</button>
+      </div>
     </div>
-    <ol class="notes__list">
-      <li>
-        <a class="note-row" href="click-the-number.html">
-          <span class="note-row__no">No. 05</span>
-          <span class="note-row__main"><span class="note-row__title">What if you could just click the number?</span><span class="note-row__dek">A TikTok about corporate reporting described the loop perfectly: a dashboard, more metrics, a report to explain them, then the raw data in Excel. So I built the fix from my couch, before bedtime.</span></span>
-          <span class="note-row__from">FRICTION → FIX · TRACEABLE METRICS</span>
+    <ol class="stories__track" tabindex="0" aria-label="Stories, scroll sideways">
+      <li class="frame frame--ink">
+        <a href="click-the-number.html">
+          <div class="frame__status" aria-hidden="true"><span>3:11</span><span>5G</span></div>
+          <div class="frame__handle" aria-hidden="true"><i></i>bluedotdallas</div>
+          <div class="frame__poster">
+            <p class="frame__no">NO. 05</p>
+            <h3 class="frame__title">What if you could just click the number?</h3>
+            <div class="frame__art"><svg viewBox="0 0 240 300" aria-hidden="true"><rect class="hard" x="52" y="26" width="150" height="262" rx="14"/><rect class="f-brand ln" x="40" y="14" width="150" height="262" rx="14"/><rect class="f-tint ln2" x="54" y="30" width="122" height="46"/><text class="t-mono f-ink" x="168" y="66" font-size="30" text-anchor="end">1958</text><rect class="f-paper ln2" x="54" y="96" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="67" y="114" font-size="13" text-anchor="middle">7</text><rect class="f-paper ln2" x="86" y="96" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="99" y="114" font-size="13" text-anchor="middle">8</text><rect class="f-paper ln2" x="118" y="96" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="131" y="114" font-size="13" text-anchor="middle">9</text><rect class="f-tint ln2" x="150" y="96" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="163" y="114" font-size="13" text-anchor="middle">÷</text><rect class="f-paper ln2" x="54" y="128" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="67" y="146" font-size="13" text-anchor="middle">4</text><rect class="f-paper ln2" x="86" y="128" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="99" y="146" font-size="13" text-anchor="middle">5</text><rect class="f-paper ln2" x="118" y="128" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="131" y="146" font-size="13" text-anchor="middle">6</text><rect class="f-tint ln2" x="150" y="128" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="163" y="146" font-size="13" text-anchor="middle">×</text><rect class="f-paper ln2" x="54" y="160" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="67" y="178" font-size="13" text-anchor="middle">1</text><rect class="f-paper ln2" x="86" y="160" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="99" y="178" font-size="13" text-anchor="middle">2</text><rect class="f-paper ln2" x="118" y="160" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="131" y="178" font-size="13" text-anchor="middle">3</text><rect class="f-tint ln2" x="150" y="160" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="163" y="178" font-size="13" text-anchor="middle">−</text><rect class="f-paper ln2" x="54" y="192" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="67" y="210" font-size="13" text-anchor="middle">0</text><rect class="f-paper ln2" x="86" y="192" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="99" y="210" font-size="13" text-anchor="middle">.</text><rect class="f-deepblue ln2" x="118" y="192" width="26" height="26" rx="4"/><text class="t-mono f-paper" x="131" y="210" font-size="13" text-anchor="middle">=</text><rect class="f-tint ln2" x="150" y="192" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="163" y="210" font-size="13" text-anchor="middle">+</text><rect class="f-paper ln2" x="54" y="224" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="67" y="242" font-size="13" text-anchor="middle">C</text><rect class="f-paper ln2" x="86" y="224" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="99" y="242" font-size="13" text-anchor="middle">%</text><rect class="f-paper ln2" x="118" y="224" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="131" y="242" font-size="13" text-anchor="middle">±</text><rect class="f-tint ln2" x="150" y="224" width="26" height="26" rx="4"/><text class="t-mono f-ink" x="163" y="242" font-size="13" text-anchor="middle">√</text></svg></div>
+            <p class="frame__sign">BLUE <span>//</span> DOT</p>
+          </div>
+          <div class="frame__caption">
+            <p class="frame__tag">FRICTION → FIX · TRACEABLE METRICS</p>
+            <p class="frame__dek"><b>bluedotdallas</b> A TikTok about corporate reporting described the loop perfectly: a dashboard, more metrics, a report to explain them, then the raw data in Excel. So I built the fix from my couch, before bedtime.</p>
+            <span class="frame__go">READ THE STORY →</span>
+          </div>
         </a>
       </li>
-      <li>
-        <a class="note-row" href="approved-is-not-payable.html">
-          <span class="note-row__no">No. 01</span>
-          <span class="note-row__main"><span class="note-row__title">Approved isn&#x27;t the same as payable.</span><span class="note-row__dek">In a lot of finance teams, a signed purchase order quietly becomes permission to pay. In the procurement build, those are two different questions with two different answers.</span></span>
-          <span class="note-row__from">TRACEABLE PROCUREMENT</span>
+      <li class="frame frame--blue">
+        <a href="approved-is-not-payable.html">
+          <div class="frame__status" aria-hidden="true"><span>8:37</span><span>5G</span></div>
+          <div class="frame__handle" aria-hidden="true"><i></i>bluedotdallas</div>
+          <div class="frame__poster">
+            <p class="frame__no">NO. 01</p>
+            <h3 class="frame__title">Approved isn&#x27;t the same as payable.</h3>
+            <div class="frame__art"><svg viewBox="0 0 84 80" aria-hidden="true"><rect x="14" y="6" width="44" height="58" fill="#fff" stroke="#12161c" stroke-width="3"/><path d="M22 18h28M22 26h28M22 34h18" stroke="#12161c" stroke-width="3"/><g transform="rotate(-14 52 54)"><rect x="30" y="44" width="46" height="18" fill="none" stroke="#0b5fff" stroke-width="3"/><text x="53" y="57.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7" font-weight="700" fill="#0b5fff" textLength="40" lengthAdjust="spacingAndGlyphs">APPROVED</text></g></svg></div>
+            <p class="frame__sign">BLUE <span>//</span> DOT</p>
+          </div>
+          <div class="frame__caption">
+            <p class="frame__tag">TRACEABLE PROCUREMENT</p>
+            <p class="frame__dek"><b>bluedotdallas</b> In a lot of finance teams, a signed purchase order quietly becomes permission to pay. In the procurement build, those are two different questions with two different answers.</p>
+            <span class="frame__go">READ THE STORY →</span>
+          </div>
         </a>
       </li>
-      <li>
-        <a class="note-row" href="gaps-are-stated-not-filled.html">
-          <span class="note-row__no">No. 02</span>
-          <span class="note-row__main"><span class="note-row__title">Gaps are stated, not filled.</span><span class="note-row__dek">A report that always looks complete is hiding something. In the traceable-metrics build, a missing approval shows up as a missing approval.</span></span>
-          <span class="note-row__from">TRACEABLE METRICS</span>
+      <li class="frame frame--pale">
+        <a href="gaps-are-stated-not-filled.html">
+          <div class="frame__status" aria-hidden="true"><span>9:41</span><span>5G</span></div>
+          <div class="frame__handle" aria-hidden="true"><i></i>bluedotdallas</div>
+          <div class="frame__poster">
+            <p class="frame__no">NO. 02</p>
+            <h3 class="frame__title">Gaps are stated, not filled.</h3>
+            <div class="frame__art"><svg viewBox="0 0 80 80" aria-hidden="true"><g fill="#fff" stroke="#12161c" stroke-width="3"><rect x="8" y="12" width="64" height="56"/></g><path d="M8 26h64M8 40h64M8 54h64M30 12v56M51 12v56" stroke="#12161c" stroke-width="2"/><rect x="33" y="43" width="15" height="8" fill="none" stroke="#0b5fff" stroke-width="2.5" stroke-dasharray="3 2"/><rect x="10" y="14" width="18" height="10" fill="#12161c"/><rect x="32" y="14" width="17" height="10" fill="#12161c"/><rect x="53" y="14" width="17" height="10" fill="#12161c"/></svg></div>
+            <p class="frame__sign">BLUE <span>//</span> DOT</p>
+          </div>
+          <div class="frame__caption">
+            <p class="frame__tag">TRACEABLE METRICS</p>
+            <p class="frame__dek"><b>bluedotdallas</b> A report that always looks complete is hiding something. In the traceable-metrics build, a missing approval shows up as a missing approval.</p>
+            <span class="frame__go">READ THE STORY →</span>
+          </div>
         </a>
       </li>
-      <li>
-        <a class="note-row" href="the-warning-before-the-call.html">
-          <span class="note-row__no">No. 03</span>
-          <span class="note-row__main"><span class="note-row__title">Why the warning comes before the phone call.</span><span class="note-row__dek">The best control against payment fraud is a phone call. The build makes sure it&#x27;s the right phone call.</span></span>
-          <span class="note-row__from">VENDOR ONBOARDING &amp; PAYMENT CONTROLS</span>
+      <li class="frame frame--ink">
+        <a href="the-warning-before-the-call.html">
+          <div class="frame__status" aria-hidden="true"><span>6:02</span><span>5G</span></div>
+          <div class="frame__handle" aria-hidden="true"><i></i>bluedotdallas</div>
+          <div class="frame__poster">
+            <p class="frame__no">NO. 03</p>
+            <h3 class="frame__title">Why the warning comes before the phone call.</h3>
+            <div class="frame__art"><svg viewBox="0 0 80 80" aria-hidden="true"><rect x="22" y="6" width="36" height="68" rx="0" fill="#12161c"/><rect x="26" y="14" width="28" height="48" fill="#fff"/><path d="M40 22l12 22H28z" fill="#0b5fff"/><rect x="38.5" y="30" width="3" height="8" fill="#fff"/><rect x="38.5" y="40" width="3" height="3" fill="#fff"/><rect x="34" y="66" width="12" height="3" fill="#fff"/></svg></div>
+            <p class="frame__sign">BLUE <span>//</span> DOT</p>
+          </div>
+          <div class="frame__caption">
+            <p class="frame__tag">VENDOR ONBOARDING &amp; PAYMENT CONTROLS</p>
+            <p class="frame__dek"><b>bluedotdallas</b> The best control against payment fraud is a phone call. The build makes sure it&#x27;s the right phone call.</p>
+            <span class="frame__go">READ THE STORY →</span>
+          </div>
         </a>
       </li>
-      <li>
-        <a class="note-row" href="no-ai-writes-these-documents.html">
-          <span class="note-row__no">No. 04</span>
-          <span class="note-row__main"><span class="note-row__title">No AI writes these documents.</span><span class="note-row__dek">For compliance paperwork, producing the same answer twice matters more than sounding good once.</span></span>
-          <span class="note-row__from">CMMC CONTROLS GENERATOR</span>
+      <li class="frame frame--blue">
+        <a href="no-ai-writes-these-documents.html">
+          <div class="frame__status" aria-hidden="true"><span>7:15</span><span>5G</span></div>
+          <div class="frame__handle" aria-hidden="true"><i></i>bluedotdallas</div>
+          <div class="frame__poster">
+            <p class="frame__no">NO. 04</p>
+            <h3 class="frame__title">No AI writes these documents.</h3>
+            <div class="frame__art"><svg viewBox="0 0 80 80" aria-hidden="true"><rect x="22" y="4" width="42" height="54" fill="#fff" stroke="#12161c" stroke-width="3"/><rect x="16" y="12" width="42" height="54" fill="#fff" stroke="#12161c" stroke-width="3"/><path d="M24 24h26M24 32h26M24 40h26M24 48h14" stroke="#12161c" stroke-width="3"/><circle cx="54" cy="62" r="10" fill="#0b5fff"/><path d="M49 62l4 4 7-8" fill="none" stroke="#fff" stroke-width="3"/></svg></div>
+            <p class="frame__sign">BLUE <span>//</span> DOT</p>
+          </div>
+          <div class="frame__caption">
+            <p class="frame__tag">CMMC CONTROLS GENERATOR</p>
+            <p class="frame__dek"><b>bluedotdallas</b> For compliance paperwork, producing the same answer twice matters more than sounding good once.</p>
+            <span class="frame__go">READ THE STORY →</span>
+          </div>
+        </a>
+      </li>
+      <li class="frame frame--pale">
+        <a href="dallas-1958.html">
+          <div class="frame__status" aria-hidden="true"><span>10:58</span><span>5G</span></div>
+          <div class="frame__handle" aria-hidden="true"><i></i>bluedotdallas</div>
+          <div class="frame__poster">
+            <p class="frame__no">NO. 01</p>
+            <h3 class="frame__title">Dallas, 1958.</h3>
+            <div class="frame__art"><svg viewBox="0 0 240 240" aria-hidden="true"><rect class="hard" x="82" y="36" width="100" height="190"/><rect class="f-paper ln2" x="48" y="46" width="24" height="10"/><rect class="f-paper ln2" x="168" y="46" width="24" height="10"/><rect class="f-paper ln2" x="48" y="66" width="24" height="10"/><rect class="f-paper ln2" x="168" y="66" width="24" height="10"/><rect class="f-paper ln2" x="48" y="86" width="24" height="10"/><rect class="f-paper ln2" x="168" y="86" width="24" height="10"/><rect class="f-paper ln2" x="48" y="106" width="24" height="10"/><rect class="f-paper ln2" x="168" y="106" width="24" height="10"/><rect class="f-paper ln2" x="48" y="126" width="24" height="10"/><rect class="f-paper ln2" x="168" y="126" width="24" height="10"/><rect class="f-paper ln2" x="48" y="146" width="24" height="10"/><rect class="f-paper ln2" x="168" y="146" width="24" height="10"/><rect class="f-paper ln2" x="48" y="166" width="24" height="10"/><rect class="f-paper ln2" x="168" y="166" width="24" height="10"/><rect class="f-paper ln2" x="48" y="186" width="24" height="10"/><rect class="f-paper ln2" x="168" y="186" width="24" height="10"/><rect class="f-ink ln" x="70" y="26" width="100" height="190"/><path class="f-paper ln2" d="M105 26 a15 15 0 0 0 30 0z"/><circle class="f-tint" cx="90" cy="196" r="7"/><text class="t-mono f-tint" x="120" y="124" font-size="14" text-anchor="middle" letter-spacing="2">BD-1958</text><rect class="f-tint" x="96" y="136" width="48" height="3"/></svg></div>
+            <p class="frame__sign">BLUE <span>//</span> DOT</p>
+          </div>
+          <div class="frame__caption">
+            <p class="frame__tag">THE TEXAS ADDRESS</p>
+            <p class="frame__dek"><b>bluedotdallas</b> In the summer of 1958, the newest engineer at Texas Instruments in Dallas had the lab mostly to himself. What he built that summer is inside nearly everything you work on today.</p>
+            <span class="frame__go">READ THE STORY →</span>
+          </div>
         </a>
       </li>
     </ol>
   </section>
 
-  <section class="wrap wrap--wide" aria-label="The Texas Address">
-    <p class="eyebrow">THE TEXAS ADDRESS</p>
-    <ul class="journal-list">
-      <li>
-        <a class="teaser" href="the-chip-was-born-here.html">
-          <div class="teaser__art">
-            <svg viewBox="0 0 360 230" role="img" aria-labelledby="chip-t" font-family="Archivo, sans-serif" font-stretch="75%" font-weight="700" font-size="8" letter-spacing="1.3" fill="#555757">
-          <title id="chip-t">Line drawing in patent style of an early integrated circuit: a thin bar of germanium with components formed on it and fine wire leads.</title>
-          <g fill="none" stroke="#1A1A1B" stroke-width="1.1">
-            <rect x="70" y="96" width="220" height="34"/>
-            <rect x="92" y="104" width="26" height="18"/><rect x="138" y="104" width="38" height="18"/><rect x="196" y="104" width="22" height="18"/><rect x="238" y="104" width="30" height="18"/>
-            <path d="M105 104C110 70 150 66 157 104M207 104C214 62 246 60 253 104M118 122C140 150 180 150 196 122"/>
-            <path d="M70 113H34M290 113H326M80 96V64M280 130V166"/>
-          </g>
-          <circle cx="157" cy="104" r="3.4" fill="#4A6BA8"/>
-          <g stroke="#494B4B" stroke-width=".7" fill="none"><path d="M120 200L150 130M250 34L230 64M40 160L70 120"/></g>
-          <text x="96" y="214">GERMANIUM BAR, ABOUT 7/16 IN.</text>
-          <text x="218" y="26">FINE WIRE LEADS</text>
-          <text x="6" y="174">ONE PIECE,</text><text x="6" y="185">NOTHING TO WIRE</text>
-          <text x="306" y="222" fill="#1A1A1B" font-size="10">FIG. 1</text>
-        </svg>
-          </div>
-          <div>
-            <p class="teaser__kicker">THE TEXAS ADDRESS · NO. 01</p>
-            <h2 class="teaser__title">The chip was born here.</h2>
-            <p class="teaser__dek">In the summer of 1958, the newest engineer at Texas Instruments in Dallas had the lab mostly to himself. What he built that summer is inside nearly everything you work on today.</p>
-            <span class="text-link">READ THE STORY →</span>
-          </div>
-        </a>
-      </li>
-    </ul>
-  </section>
+  <script>
+  (function () {
+    var track = document.querySelector('.stories__track');
+    var nav = document.querySelector('.stories__nav');
+    if (!track || !nav) return;
+    nav.hidden = false;
+    var btns = nav.querySelectorAll('.stories__btn');
+    function update() {
+      var max = track.scrollWidth - track.clientWidth - 2;
+      btns[0].disabled = track.scrollLeft <= 2;
+      btns[1].disabled = track.scrollLeft >= max;
+    }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var card = track.querySelector('.frame');
+        var step = card ? card.getBoundingClientRect().width + 40 : track.clientWidth * 0.8;
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        track.scrollBy({ left: step * Number(b.dataset.dir), behavior: reduce ? 'auto' : 'smooth' });
+      });
+    });
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      track.classList.add('is-armed');
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { root: track, threshold: 0.15 });
+      track.querySelectorAll('.frame').forEach(function (f, n) { f.style.setProperty('--d', (n % 4) * 90 + 'ms'); io.observe(f); });
+    }
+  })();
+  </script>
 
   <section id="contact" class="cta">
     <p class="cta__line">Got a version of this problem? Let's figure out what we can build.</p>

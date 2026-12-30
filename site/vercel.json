@@ -2,14 +2,34 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "smiddy.click" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "smiddy.click"
+        }
+      ],
       "destination": "https://bluedotdallas.com/:path*",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.smiddy.click" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.smiddy.click"
+        }
+      ],
       "destination": "https://bluedotdallas.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/journal/the-chip-was-born-here.html",
+      "destination": "/journal/dallas-1958.html",
+      "permanent": true
+    },
+    {
+      "source": "/journal/the-chip-was-born-here",
+      "destination": "/journal/dallas-1958.html",
       "permanent": true
     }
   ]

@@ -1590,3 +1590,183 @@ a { color: var(--link); }
    start; the narrow column keeps its 760px reading measure. */
 .wrap:not(.wrap--wide) { max-width: 980px; }
 .wrap:not(.wrap--wide) > * { max-width: 760px; }
+/* ---------- Display type, toned down (2026-12-30) ----------
+   Anybody 800 caps stays for page-level titles only: hero, statements,
+   section titles, page titles, thesis, CTA and band lines.
+   Card names, item names, sub-heads and pull quotes move to the body
+   face in sentence case, so the heavy caps read as an accent, not a wall. */
+.fix__title, .tier__name, .offer .tier__name, .project__name, .bench__name, .step__title,
+.work-next__name, .evolve__name, .nots h3, .svc-demo__name, .note-row__title, .flow__name,
+.vault__grid h3, .work-why__list strong, .svc-nots strong, .duties__col strong,
+.lesson-list b, .ledger__outcome, .chapter h3, .article-body h3, .demo h3, .teaser__title {
+  font-family: var(--sans);
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+.pull, .quote blockquote p { font-family: var(--sans); font-weight: 500; letter-spacing: -0.005em; line-height: 1.35; }
+.what__lede--big { font-weight: 700; }
+
+/* ---------- Compact page headers (2026-12-30) ----------
+   Page titles were 68px caps in a narrow column under up to 160px of
+   padding. Smaller, wider, closer to the nav: one or two lines, not four. */
+.work-head, .journal-head { padding-top: 56px; padding-bottom: 28px; }
+.article-head { padding-top: 64px; padding-bottom: 28px; }
+.work-head__title, .journal-title {
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.04;
+  max-width: 28ch;
+  margin-bottom: 14px;
+}
+.article-title { font-size: clamp(30px, 3.6vw, 48px); line-height: 1.02; }
+.work-head .eyebrow, .journal-head .eyebrow { margin-bottom: 12px; }
+.work-head__lede { margin-bottom: 20px; }
+@media (max-width: 760px) {
+  .work-head, .journal-head, .article-head { padding-top: 36px; padding-bottom: 20px; }
+}
+
+/* ---------- Journal: dark story carousel (2026-12-30) ---------- */
+.stories { background: var(--dark-bg); color: var(--dark-ink); padding: 56px 0 64px; margin-top: 8px; }
+.stories__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 28px; }
+.stories__title { font-family: var(--display); font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em; line-height: 1.02; font-size: clamp(24px, 2.6vw, 34px); color: var(--dark-ink); margin: 0 0 12px; max-width: 24ch; }
+.stories__intro { font-family: var(--sans); font-size: 16px; line-height: 1.55; color: var(--dark-muted); margin: 0; max-width: 60ch; }
+.stories__nav { display: flex; gap: 8px; flex-shrink: 0; }
+.stories__nav[hidden] { display: none; }
+.stories__btn { width: 44px; height: 44px; background: transparent; color: var(--dark-ink); border: 1px solid var(--dark-rule); font: 500 18px/1 var(--mono); cursor: pointer; transition: border-color .2s var(--ease), color .2s var(--ease); }
+.stories__btn:hover:not(:disabled) { border-color: var(--dark-ink); }
+.stories__btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.stories__btn:disabled { color: var(--dark-rule); cursor: default; }
+.stories__track {
+  list-style: none; margin: 0; padding: 4px max(var(--gutter), calc((100vw - 1240px) / 2)) 12px;
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(280px, 340px); gap: 20px;
+  overflow-x: auto; scroll-snap-type: x mandatory;
+  scroll-padding-inline: max(var(--gutter), calc((100vw - 1240px) / 2));
+  scrollbar-width: thin; scrollbar-color: var(--dark-rule) transparent;
+}
+.stories__track:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+.story-card { scroll-snap-align: start; }
+.story-card a {
+  display: flex; flex-direction: column; height: 100%; box-sizing: border-box;
+  padding: 24px; text-decoration: none; color: inherit;
+  background: #232526; box-shadow: inset 0 0 0 1px var(--dark-rule);
+  transition: box-shadow .2s var(--ease), background .2s var(--ease);
+}
+.story-card a:hover, .story-card a:focus-visible { background: #2A2D2E; box-shadow: inset 0 0 0 1px var(--dark-muted); outline: none; }
+.story-card__art { background: var(--paper); margin: -24px -24px 20px; padding: 14px; }
+.story-card__art svg { display: block; width: 100%; height: auto; }
+.story-card__meta { display: flex; justify-content: space-between; gap: 12px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dark-muted); margin: 0 0 14px; }
+.story-card__meta span:first-child { color: #8FA8D6; flex-shrink: 0; }
+.story-card__meta span:last-child { text-align: right; }
+.story-card__title { font-family: var(--sans); font-weight: 600; font-size: 21px; line-height: 1.22; letter-spacing: -0.01em; color: var(--dark-ink); margin: 0 0 10px; }
+.story-card__dek { font-family: var(--sans); font-size: 15px; line-height: 1.55; color: var(--dark-muted); margin: 0 0 20px; }
+.story-card__go { margin-top: auto; font-family: var(--mono); font-size: 12px; letter-spacing: 0.18em; color: var(--dark-ink); }
+@media (max-width: 760px) {
+  .stories { padding: 40px 0 44px; }
+  .stories__nav { display: none; }
+  .stories__track { grid-auto-columns: 82%; }
+}
+@media (prefers-reduced-motion: reduce) { .stories__track { scroll-behavior: auto; } }
+
+/* ---------- Article heads: left-aligned, compact (2026-12-30) ----------
+   Rule: the first screen is never one centered, stacked headline.
+   Title, meta and dek sit left in the reading column; the figure or body
+   starts on the first screen. */
+.article-head { text-align: left; padding-top: 48px; padding-bottom: 24px; }
+.article-head .eyebrow { margin-bottom: 12px; }
+.article-title, .article-title--note {
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.06;
+  max-width: 30ch;
+  margin: 0 0 12px;
+  text-wrap: balance;
+}
+.article-dateline { margin: 0 0 14px; }
+.article-dek { margin: 0; max-width: 60ch; font-size: clamp(17px, 1.4vw, 19px); }
+@media (max-width: 760px) { .article-head { padding-top: 32px; } }
+
+/* ---------- Journal: story frames (social-screen cards) (2026-12-30) ----------
+   Each card is a portrait screen: poster (headline, art, sign-off) over a
+   caption. Themes rotate ink / blue / pale, as in the social frames. */
+.stories__track { grid-auto-columns: minmax(240px, 270px); gap: 18px; }
+.frame { scroll-snap-align: start; }
+.frame a { display: flex; flex-direction: column; height: 100%; text-decoration: none; color: inherit; background: #F7F8FA; overflow: hidden; box-shadow: 0 0 0 1px var(--dark-rule); transition: transform .2s var(--ease), box-shadow .2s var(--ease); }
+.frame a:hover, .frame a:focus-visible { transform: translateY(-3px); box-shadow: 0 0 0 2px var(--dark-ink); outline: none; }
+.frame__poster { position: relative; aspect-ratio: 4 / 5; padding: 22px 20px 18px; display: flex; flex-direction: column; box-sizing: border-box; }
+.frame--ink  .frame__poster { background: #0B0D10; color: #fff; }
+.frame--blue .frame__poster { background: #0A5CFF; color: #fff; }
+.frame--pale .frame__poster { background: #DCE7FF; color: #141414; }
+.frame__no { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.18em; margin: 0 0 12px; opacity: .75; }
+.frame__title { font-family: var(--display); font-weight: 900; text-transform: uppercase; letter-spacing: -0.03em; line-height: 0.98; font-size: 25px; margin: 0; max-width: 11ch; text-wrap: balance; }
+.frame__art { position: absolute; right: 16px; bottom: 44px; width: 78px; }
+.frame__art svg { display: block; width: 100%; height: auto; }
+.frame__sign { margin: auto 0 0; font-family: var(--display); font-weight: 900; font-size: 11px; letter-spacing: 0.22em; }
+.frame__sign span { color: #8FB0FF; }
+.frame--blue .frame__sign span { color: #fff; opacity: .7; }
+.frame--pale .frame__sign span { color: #0A5CFF; }
+.frame__caption { padding: 14px 16px 16px; display: flex; flex-direction: column; flex: 1; color: #141414; }
+.frame__tag { font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em; color: #555757; margin: 0 0 6px; }
+.frame__dek { font-family: var(--sans); font-size: 13.5px; line-height: 1.5; margin: 0 0 12px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.frame__go { margin-top: auto; font-family: var(--mono); font-size: 11px; letter-spacing: 0.16em; color: #141414; }
+@media (max-width: 760px) { .stories__track { grid-auto-columns: 72%; } }
+@media (prefers-reduced-motion: reduce) { .frame a { transition: none; } .frame a:hover { transform: none; } }
+.stories__head { max-width: none; box-sizing: border-box; padding-left: max(var(--gutter), calc((100vw - 1240px) / 2)); padding-right: max(var(--gutter), calc((100vw - 1240px) / 2)); }
+
+/* Story frames on Blue Dot system tokens (from Blue Dot Design System) */
+.frame { --bd-brand: #0b5fff; --bd-brand-bright: #3d8bff; --bd-brand-deep: #06234d; --bd-tint: #dbe8ff; --bd-night: #070a10; --bd-ink: #12161c; --bd-paper: #f7f9fc; --bd-paper-mid: #eaeef3; }
+.frame a { background: var(--bd-paper); }
+.frame--ink  .frame__poster { background: var(--bd-night); }
+.frame--blue .frame__poster { background: var(--bd-brand); }
+.frame--pale .frame__poster { background: var(--bd-tint); color: var(--bd-ink); }
+.frame__sign span { color: var(--bd-brand-bright); }
+.frame--pale .frame__sign span { color: var(--bd-brand); }
+.frame__caption, .frame__go { color: var(--bd-ink); }
+.frame__art { width: 84px; }
+/* Brand illustration classes (SocialFrames objects) */
+.frame__art .hard { fill: var(--bd-ink); opacity: .16; stroke: none; }
+.frame--ink .frame__art .hard { fill: #fff; opacity: .14; }
+.frame__art .ln2 { stroke: var(--bd-ink); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.frame__art .ln { stroke: var(--bd-ink); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.frame__art .f-brand { fill: var(--bd-brand); }
+.frame__art .f-deepblue { fill: var(--bd-brand-deep); }
+.frame__art .f-ink { fill: var(--bd-ink); }
+.frame__art .f-paper { fill: var(--bd-paper); }
+.frame__art .f-tint { fill: var(--bd-tint); }
+.frame__art .f-mid { fill: var(--bd-paper-mid); }
+.frame__art .t-mono { font-family: var(--mono); }
+
+/* ---------- Story frames as phone screens (2026-12-30) ----------
+   The card IS the phone screen: rounded, thick ink bezel, status bar and
+   handle, poster, caption. Roomier rail, entrance + hover motion. */
+.stories { padding: 72px 0 88px; }
+.stories__track {
+  grid-auto-columns: 292px; gap: 40px;
+  padding-top: 24px; padding-bottom: 36px;
+  scrollbar-width: none;
+}
+.stories__track::-webkit-scrollbar { display: none; }
+.frame a {
+  border-radius: 40px !important;
+  border: 8px solid #12161c;
+  box-shadow: 0 0 0 1.5px #3a4352, 0 24px 48px -20px rgb(0 0 0 / .8);
+  background: var(--bd-paper);
+  transition: transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s cubic-bezier(.2,.8,.2,1);
+}
+.frame a:hover, .frame a:focus-visible {
+  transform: translateY(-10px) rotate(-1deg);
+  box-shadow: 0 0 0 1.5px var(--bd-brand-bright), 0 36px 60px -22px rgb(11 95 255 / .45);
+}
+.frame:nth-child(even) a:hover, .frame:nth-child(even) a:focus-visible { transform: translateY(-10px) rotate(1deg); }
+.frame__status { display: flex; justify-content: space-between; padding: 10px 20px 4px; font: 600 10.5px/1 var(--mono); color: var(--bd-ink); }
+.frame__handle { display: flex; align-items: center; gap: 8px; padding: 6px 14px 10px; font: 500 11px/1 var(--mono); color: var(--bd-ink); }
+.frame__handle i { width: 20px; height: 20px; border-radius: 50% !important; background: var(--bd-brand); flex-shrink: 0; }
+.frame__poster { aspect-ratio: 1 / 1.08; padding: 22px 18px 16px; }
+.frame__title { font-size: 24px; }
+.frame__caption { padding: 12px 14px 18px; }
+.frame__dek b { font-weight: 700; }
+.frame__go { font-size: 10.5px; }
+/* Entrance: frames rise in as they scroll into view */
+.stories__track.is-armed .frame { opacity: 0; transform: translateY(28px) scale(.96); transition: opacity .6s var(--ease), transform .7s cubic-bezier(.2,.8,.2,1); transition-delay: var(--d, 0ms); }
+.stories__track.is-armed .frame.is-in { opacity: 1; transform: none; }
+@media (max-width: 760px) { .stories__track { grid-auto-columns: 74%; gap: 22px; } }
+@media (prefers-reduced-motion: reduce) { .frame a, .frame a:hover { transition: none; transform: none; } }
