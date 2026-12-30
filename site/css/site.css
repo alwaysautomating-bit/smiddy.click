@@ -1330,13 +1330,12 @@ body { background: var(--page-bg); color: var(--ink-800); font-family: var(--san
 *, *::before, *::after { border-radius: 0 !important; }
 .evolve__stage::before, .tier__gets li::before, .hero__sub::before { border-radius: 50% !important; }
 
-/* ---------- Display type: Anybody, ALL-CAPS, tight ---------- */
-.hero__title, .statement, .what__lede, .section-title, .thesis__title, .teaser__title,
-.journal-title, .article-title, .work-head__title, .cta__line, .opener, .band__line p,
-.fix__title, .tier__name, .offer .tier__name, .project__name, .bench__name, .step__title,
-.work-next__name, .evolve__name, .nots h3, .svc-demo__name, .note-row__title, .flow__name,
-.vault__grid h3, .work-why__list strong, .svc-nots strong, .duties__col strong,
-.lesson-list b, .ledger__outcome, .chapter h2, .chapter h3, .article-body h3, .demo h3 {
+/* ---------- Display type: Anybody, ALL-CAPS, tight ----------
+   BD-TYPE-003 (Dec 30, 2026): Anybody is for declarative lines only: the hero,
+   one big statement per section, and each page's title. Section headings, card
+   names, prices and quotes use the body face (see "Headings: body face" below). */
+.hero__title, .what__lede, .thesis__title, .journal-title, .article-title,
+.work-head__title, .band__line p {
   font-family: var(--display);
   font-style: normal;
   font-stretch: 100%;
@@ -1349,12 +1348,32 @@ body { background: var(--page-bg); color: var(--ink-800); font-family: var(--san
 .hero__title { font-weight: 900; color: #fff; letter-spacing: -0.04em; line-height: 0.94; text-shadow: 0 10px 30px rgb(0 0 0 / 0.6); }
 .hero__content .hero__title { font-size: min(92px, 7.2vw); }
 .statement { line-height: 1.02; }
-.section-title { font-size: clamp(30px, 3.6vw, 46px); letter-spacing: -0.03em; }
 .what__lede--big { font-size: clamp(38px, 4.8vw, 62px); font-weight: 800; letter-spacing: -0.035em; line-height: 0.98; }
 .work-head__title, .journal-title, .article-title { font-size: clamp(36px, 5.4vw, 68px); line-height: 0.98; }
 .article-title--note { font-size: clamp(32px, 4.4vw, 54px); }
 
-/* Card and item names: smaller, still caps */
+/* ---------- Headings: body face (BD-TYPE-003) ----------
+   Section titles, statements, card and item names: Be Vietnam Pro, heavier
+   weight, sentence case. Anybody stays for the declarative lines above. */
+.statement, .section-title, .teaser__title, .cta__line, .opener,
+.fix__title, .tier__name, .offer .tier__name, .project__name, .bench__name, .step__title,
+.work-next__name, .evolve__name, .nots h3, .svc-demo__name, .note-row__title, .flow__name,
+.vault__grid h3, .work-why__list strong, .svc-nots strong, .duties__col strong,
+.lesson-list b, .ledger__outcome, .chapter h2, .chapter h3, .article-body h3, .demo h3 {
+  font-family: var(--sans);
+  font-style: normal;
+  font-stretch: 100%;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  color: var(--ink);
+}
+.section-title { font-size: clamp(28px, 3.2vw, 40px); letter-spacing: -0.03em; line-height: 1.08; }
+.statement, .opener { font-weight: 600; }
+.cta__line { font-weight: 700; }
+
+/* Card and item names: smaller (body face) */
 .fix__title { font-size: clamp(20px, 1.7vw, 24px); letter-spacing: -0.01em; line-height: 1.08; }
 .tier__name, .offer .tier__name { font-size: clamp(19px, 1.6vw, 22px); letter-spacing: -0.01em; line-height: 1.1; }
 .project__name, .bench__name, .step__title, .work-next__name, .evolve__name, .nots h3,
@@ -1365,7 +1384,7 @@ body { background: var(--page-bg); color: var(--ink-800); font-family: var(--san
 .offer .tier__name { color: #fff; }
 
 /* Prices: the loudest numbers on the page */
-.tier__amount, .offer .tier__amount { font-family: var(--display); font-weight: 900; font-style: normal; letter-spacing: -0.03em; }
+.tier__amount, .offer .tier__amount { font-family: var(--sans); font-weight: 700; font-style: normal; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
 .offer .tier__per { font-family: var(--mono); font-size: 13px; letter-spacing: 0.08em; color: var(--dark-muted); }
 
 /* Long-form ledes and decks: body face, no italics */
@@ -1384,9 +1403,9 @@ body { background: var(--page-bg); color: var(--ink-800); font-family: var(--san
 
 /* Pull quotes: display face, sentence case, blue rule */
 .pull, .quote blockquote p {
-  font-family: var(--display);
+  font-family: var(--sans);
   font-style: normal;
-  font-weight: 800;
+  font-weight: 600;
   text-transform: none;
   letter-spacing: -0.01em;
   line-height: 1.22;
