@@ -1770,3 +1770,41 @@ a { color: var(--link); }
 .stories__track.is-armed .frame.is-in { opacity: 1; transform: none; }
 @media (max-width: 760px) { .stories__track { grid-auto-columns: 74%; gap: 22px; } }
 @media (prefers-reduced-motion: reduce) { .frame a, .frame a:hover { transition: none; transform: none; } }
+
+/* ---------- Journal hero rail (2026-12-30) ----------
+   The dark band is the hero, right under the nav. One left edge (--edge)
+   for the title line, the sub line and the first phone. Arrows sit on
+   either side of the rail; cards slide, they don't fade or jump. */
+.stories { --edge: max(var(--gutter), calc((100vw - 1240px) / 2)); margin-top: 0; padding: 40px 0 64px; }
+.stories__head { max-width: none; padding: 0 var(--edge); margin: 0 0 28px; display: block; }
+.stories__h1 {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin: 0 0 10px;
+  font-family: var(--display); font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em;
+  font-size: clamp(30px, 3.2vw, 42px); line-height: 1; color: var(--dark-ink);
+}
+.stories__h1 span { font-family: var(--sans); font-weight: 400; text-transform: none; letter-spacing: 0; font-size: clamp(16px, 1.3vw, 19px); line-height: 1.4; color: var(--dark-muted); }
+.stories__sub { margin: 0; font-family: var(--sans); font-size: 15.5px; line-height: 1.5; color: var(--dark-muted); max-width: none; }
+.stories__sub b { color: var(--dark-ink); font-weight: 600; }
+.stories__rail { position: relative; }
+.stories__track { padding: 20px var(--edge) 32px; scroll-padding-inline: var(--edge); scroll-snap-type: x proximity; scroll-behavior: auto; }
+.stories__track.is-sliding { scroll-snap-type: none; }
+.stories__track .frame { opacity: 1 !important; transform: none !important; }
+.stories__btn {
+  position: absolute; top: 50%; z-index: 2; transform: translateY(-50%);
+  width: 48px; height: 48px; border-radius: 50% !important;
+  background: rgb(7 10 16 / .82); color: #fff; border: 1px solid rgb(255 255 255 / .28);
+  backdrop-filter: blur(6px); font: 500 18px/1 var(--mono); cursor: pointer;
+  transition: opacity .25s var(--ease), border-color .2s var(--ease), background .2s var(--ease);
+}
+.stories__btn--prev { left: max(10px, calc(var(--edge) - 64px)); }
+.stories__btn--next { right: max(10px, calc(var(--edge) - 64px)); }
+.stories__btn:hover:not(:disabled) { border-color: #fff; background: var(--bd-brand, #0b5fff); }
+.stories__btn:disabled { opacity: 0; pointer-events: none; }
+.stories__btn[hidden] { display: none; }
+@media (max-width: 760px) {
+  .stories { padding: 28px 0 44px; }
+  .stories__btn { display: none; }
+}
+.stories__head { padding-right: var(--gutter); }
+.stories__sub { font-size: 14.5px; }
+@media (min-width: 1400px) { .stories__sub { white-space: nowrap; } }
