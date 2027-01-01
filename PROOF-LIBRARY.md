@@ -70,6 +70,8 @@ Rules:
 - **Status:** Working build · Illustrative data · Part of ICARUS
 - **Built:** official wording, plain English, company to-do list and example for each of 110 controls (count checked in the data files 2027-01-01); three kinds of proof tracked per objective; interview practice; progress by topic; notes download; optional AI drafting, gap check and practice feedback (Google Gemini).
 - **Not yet:** no connection to live systems; statuses are self-reported; answers live in one browser; no shared accounts.
+- **Place in ICARUS:** the entry point (confirmed by Laura 2027-01-01).
+- **AI screenshots:** demos from the app with sample responses (confirmed by Laura 2027-01-01). Label them as demos wherever they appear.
 - **AI:** the AI buttons appear only when a Gemini key is configured. Using one sends the company profile, the control text and what the user typed. Output is a draft the company checks and approves. Don't say "no AI writes these documents"; that described the earlier build.
 - **Wording:** never "compliant" or "certified". A planning tool, not a certification, an assessment or an SPRS score.
 - **Regulatory status:** CMMC Phase II was suspended on July 13, 2026 pending review; self-assessments and existing contract cybersecurity rules still apply. Recheck before reusing.

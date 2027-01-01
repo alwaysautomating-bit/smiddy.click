@@ -20,7 +20,7 @@ Prices are published. Scope and timing are stated up front, and clients can stop
 - [Traceable Metrics](https://bluedotdallas.com/work/traceable-metrics.html): construction cost dashboard where every number opens to its records, approvals, documents and timing. Built in ICARUS, Blue Dot's operational software platform.
 - [Traceable Procurement](https://bluedotdallas.com/work/traceable-procurement.html): purchase orders traced from the original need to the final payment, including why a vendor was selected. Built in ICARUS.
 - [Vendor Onboarding & Payment Controls](https://bluedotdallas.com/work/vendor-onboarding.html): vendors can be set up immediately; payment stays locked until bank details are verified by phone. Built in ICARUS.
-- [Secure-CMMC](https://bluedotdallas.com/work/cmmc-controls.html): all 110 CMMC Level 2 controls in plain English for small defense contractors, with a company to-do list, proof tracking and interview practice. Optional AI drafting, checked and approved by the company. Part of ICARUS. A planning tool; not a certification.
+- [Secure-CMMC](https://bluedotdallas.com/work/cmmc-controls.html): all 110 CMMC Level 2 controls in plain English for small defense contractors, with a company to-do list, proof tracking and interview practice. Optional AI drafting (screenshots show demo responses), checked and approved by the company. The entry point to ICARUS. A planning tool; not a certification.
 
 Each demo page lists what is built and what is not yet.
 
