@@ -1854,3 +1854,24 @@ a { color: var(--link); }
 .built__intro { margin: -14px 0 32px; max-width: 640px; }
 .built__intro .what__sub { margin: 0 0 10px; }
 .built__tagline { margin: 14px 0 0; font-family: var(--mono); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-850); }
+
+/* ---------- Declarative section lines and the night section (2027-01-01) ----------
+   BD-TYPE-003 allows one Anybody statement per section. Use --display for a
+   short declarative line only; ordinary section titles stay in the body face.
+   .night is the floodlit world for a full-width section on a demo page. */
+.section-title--display {
+  font-family: var(--display);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.035em;
+  font-size: clamp(38px, 4.8vw, 62px);
+  line-height: 0.98;
+}
+.night { background: var(--dark-bg); color: var(--dark-ink); margin: 72px 0; padding: 88px 0; }
+.night .work-why { margin-top: 0; margin-bottom: 0; padding-top: 0; padding-bottom: 0; }
+.night .eyebrow { color: var(--dark-muted); }
+.night .section-title, .night .work-why__list strong { color: #fff; }
+.night .work-why__list, .night .work-why__list li { border-color: var(--dark-rule); color: rgb(255 255 255 / 0.82); }
+.night a { color: var(--blue-bright); text-decoration-color: rgb(61 139 255 / 0.5); }
+.night a:hover { color: #fff; }
+@media (max-width: 760px) { .night { margin: 48px 0; padding: 64px 0; } }
