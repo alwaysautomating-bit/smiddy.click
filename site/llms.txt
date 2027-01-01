@@ -20,7 +20,7 @@ Prices are published. Scope and timing are stated up front, and clients can stop
 - [Traceable Metrics](https://bluedotdallas.com/work/traceable-metrics.html): construction cost dashboard where every number opens to its records, approvals, documents and timing. Built in ICARUS, Blue Dot's operational software platform.
 - [Traceable Procurement](https://bluedotdallas.com/work/traceable-procurement.html): purchase orders traced from the original need to the final payment, including why a vendor was selected. Built in ICARUS.
 - [Vendor Onboarding & Payment Controls](https://bluedotdallas.com/work/vendor-onboarding.html): vendors can be set up immediately; payment stays locked until bank details are verified by phone. Built in ICARUS.
-- [CMMC Controls Generator](https://bluedotdallas.com/work/cmmc-controls.html): helps small defense contractors prepare for a CMMC Level 2 assessment with system-specific policy, procedure, evidence and assessor-prep documents. Preparation only; not a certification.
+- [Secure-CMMC](https://bluedotdallas.com/work/cmmc-controls.html): all 110 CMMC Level 2 controls in plain English for small defense contractors, with a company to-do list, proof tracking and interview practice. Optional AI drafting, checked and approved by the company. Part of ICARUS. A planning tool; not a certification.
 
 Each demo page lists what is built and what is not yet.
 
@@ -28,7 +28,7 @@ Each demo page lists what is built and what is not yet.
 
 - [Approach](https://bluedotdallas.com/approach.html): how Blue Dot works and what it is not.
 - [The founder journey](https://bluedotdallas.com/founder.html): from wealth management and accounting operations to building the tools.
-- [Journal](https://bluedotdallas.com/journal/index.html): Build Notes (one decision at a time from builds that run: approval vs. payment, stating gaps instead of filling them, phone verification before payment, reproducible compliance documents) and The Texas Address (Texas technology history).
+- [Journal](https://bluedotdallas.com/journal/index.html): Build Notes (one decision at a time from builds that run: approval vs. payment, stating gaps instead of filling them, phone verification before payment, why a fluent draft is not evidence, how Secure-CMMC started) and The Texas Address (Texas technology history).
 
 ## Contact
 

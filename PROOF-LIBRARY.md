@@ -63,19 +63,20 @@ Rules:
 - **Publication edits:** bank name replaced with "Example Bank, N.A."; onboarding link replaced with `example.com/vendor-intake/demo` (disclosed on the page). Captures showing full account numbers or an error toast are excluded.
 - **Source:** ICARUS `docs/demo/vendor-onboarding/`.
 
-### CMMC Controls Generator
+### Secure-CMMC
 
-- **Public page:** `site/work/cmmc-controls.html` · homepage card
-- **Capability:** control-driven compliance documents: one control record generates the policy, procedure, evidence plan and assessment prep (interview, examine, observe), specific to the company's own systems. Helps small contractors prepare before a paid assessment.
-- **Status:** Working build · Illustrative data · Standalone app (not part of ICARUS)
-- **Built:** onboarding with environment inference; overview, policy, procedure, technical, evidence, validation and assessment views projected from canonical control records; implementation-profile swap (Entra ID / Okta) that rewrites every output; generated policy manual outlines; Express + React app; 19 architecture tests passing (verified 2026-11-11).
-- **Not yet:** three controls modelled end to end (AC.L2-3.1.1, AC.L2-3.1.2, AU.L2-3.3.1); a catalog file lists 99 of the 110 control IDs but isn't wired into the UI; evidence connectors are simulated, no live ingestion; AI assist endpoints exist but were not used in any published capture.
-- **How outputs are made:** deterministic projection functions (`src/domain/controlProjections.ts`) read the control record; implementation-profile mappings (`src/domain/implementationProfiles.ts`) substitute the company's systems, evidence sources and owners. No AI in the generation path; say "assembled from control records and system mappings", not "AI-generated".
-- **Evolution path shown on the page:** control requirement (built) → company configuration (built) → implementation guidance (built) → evidence collection (partly built: requirements defined, live collection planned) → verification (planned) → readiness status (planned).
-- **Wording:** never "compliant" or "certified". It is preparation and evidence for an assessment, not a certification or a substitute for an authorized assessor.
-- **Naming note:** the repo's positioning doc calls the product "Icarus". The site uses "CMMC Controls Generator" to avoid confusion with the ICARUS operations platform.
-- **Source:** `alwaysautomating-bit/cmmc-level-2-compliance-engine` at 7a3e012, captured with Playwright against a local run (no Gemini key; no AI calls fired in captured views).
-- **Media:** `site/work/media/cmmc-*.webp`, `card-cmmc.webp`.
+- **Public page:** `site/work/cmmc-controls.html` · homepage card · Build Notes 04 and 06
+- **Capability:** all 110 CMMC Level 2 controls (NIST SP 800-171 Rev 2) explained for a small company, with a company to-do list, proof tracking and interview practice.
+- **Status:** Working build · Illustrative data · Part of ICARUS
+- **Built:** official wording, plain English, company to-do list and example for each of 110 controls (count checked in the data files 2027-01-01); three kinds of proof tracked per objective; interview practice; progress by topic; notes download; optional AI drafting, gap check and practice feedback (Google Gemini).
+- **Not yet:** no connection to live systems; statuses are self-reported; answers live in one browser; no shared accounts.
+- **AI:** the AI buttons appear only when a Gemini key is configured. Using one sends the company profile, the control text and what the user typed. Output is a draft the company checks and approves. Don't say "no AI writes these documents"; that described the earlier build.
+- **Wording:** never "compliant" or "certified". A planning tool, not a certification, an assessment or an SPRS score.
+- **Regulatory status:** CMMC Phase II was suspended on July 13, 2026 pending review; self-assessments and existing contract cybersecurity rules still apply. Recheck before reusing.
+- **Origin dates:** April 20, April 23, May 3 and July 10, 2026, from the founder's dated messages, a dated document and a public post. They show work in progress before the pause, not a finished product.
+- **Source:** `alwaysautomating-bit/Compliance-Engine` at 98045ed, captured with Playwright against a local run with no Gemini key. The `scmmc-ai-*` captures were supplied by the founder.
+- **Media:** `site/work/media/scmmc-*.webp`, `card-secure-cmmc.webp`, `receipt-*.webp`.
+- **Earlier build:** CMMC Controls Generator (`cmmc-level-2-compliance-engine` at 7a3e012), three controls assembled by fixed rules. Its `cmmc-*.webp` captures are no longer used on the site.
 
 ### Field capture
 

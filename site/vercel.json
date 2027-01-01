@@ -31,6 +31,16 @@
       "source": "/journal/the-chip-was-born-here",
       "destination": "/journal/dallas-1958.html",
       "permanent": true
+    },
+    {
+      "source": "/journal/no-ai-writes-these-documents.html",
+      "destination": "/journal/fluency-isnt-evidence.html",
+      "permanent": true
+    },
+    {
+      "source": "/journal/no-ai-writes-these-documents",
+      "destination": "/journal/fluency-isnt-evidence.html",
+      "permanent": true
     }
   ]
 }
