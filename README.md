@@ -35,6 +35,17 @@ Grayscale is applied automatically. The skyline also gets extra contrast and a b
 
 Open a template in a browser and print it, or save it as PDF, with margins set to **None** and **Background graphics** turned on. Each `<section class="page">` prints as exactly one sheet, and anything that runs past the page is cut off, so keep copy within each page. Replace the `[bracketed]` placeholders with real content. To fill a figure placeholder (`.figure__box`), swap its inner `<p>` for an `<img>` or inline `<svg>`.
 
+### Origin story (two web pages that go together)
+
+`origin-story-1-project-page.html` is the professional page: what the project does, who it's for, what works and what doesn't yet. It shows one dated receipt, then links to `origin-story-2-journal-post.html`, the real version in order, with the questions, early attempts and typos left in. The post links back to the project.
+
+1. Write the Journal post first, from real messages and dates.
+2. Pick its strongest receipt for the project page.
+3. Copy the files to `site/journal/` and `site/work/`, rename them and replace every `[bracket]`. Images and styles load only from there.
+4. Add the post to `site/journal/index.html`, and both pages to `site/sitemap.xml` and `site/llms.txt`.
+
+The live example is `site/work/cmmc-controls.html` and `site/journal/is-noble-usage-allowed.html`.
+
 ## Open items
 
 - **GET IN TOUCH** buttons point at `#contact` and are marked `TODO`. They need a real destination, such as a `mailto:` address or a booking link.
