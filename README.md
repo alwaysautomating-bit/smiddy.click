@@ -37,10 +37,10 @@ Open a template in a browser and print it, or save it as PDF, with margins set t
 
 ### Origin story (two web pages that go together)
 
-`origin-story-1-project-page.html` is the professional page: what the project does, who it's for, what works and what doesn't yet. It shows one dated receipt, then links to `origin-story-2-journal-post.html`, the real version in order, with the questions, early attempts and typos left in. The post links back to the project.
+`origin-story-1-project-page.html` is the professional page: what the project does, who it's for, what works and what doesn't yet. It shows where the idea started, with a dated receipt, then links to `origin-story-2-journal-post.html`, the real version in order, with the questions, early attempts and typos left in. The post links back to the project.
 
 1. Write the Journal post first, from real messages and dates.
-2. Pick its strongest receipt for the project page.
+2. Show the first receipt on the project page, right under the line with its date, and link it to that date in the post.
 3. Copy the files to `site/journal/` and `site/work/`, rename them and replace every `[bracket]`. Images and styles load only from there.
 4. Add the post to `site/journal/index.html`, and both pages to `site/sitemap.xml` and `site/llms.txt`.
 
