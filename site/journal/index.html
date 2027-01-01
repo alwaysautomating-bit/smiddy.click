@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Journal — Blue Dot Technology</title>
-<meta name="description" content="Stories about how work gets done in Texas, and how it gets better. From the Blue Dot Technology journal.">
+<meta name="description" content="Stories about how Texas is building it better. From the Blue Dot Technology journal.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Blue Dot Technology">
 <meta property="og:title" content="Journal — Blue Dot Technology">
-<meta property="og:description" content="Stories about how work gets done in Texas, and how it gets better. From the Blue Dot Technology journal.">
+<meta property="og:description" content="Stories about how Texas is building it better. From the Blue Dot Technology journal.">
 <meta property="og:url" content="https://bluedotdallas.com/journal/index.html">
 <meta property="og:image" content="https://bluedotdallas.com/images/og-card.jpg">
 <meta property="og:image:width" content="1200">
@@ -39,8 +39,8 @@
 <main>
   <section id="stories" class="stories" aria-labelledby="stories-h1">
     <div class="stories__head">
-      <h1 id="stories-h1" class="stories__h1">Journal <span>Stories about how work gets done in Texas, and how it gets better.</span></h1>
-      <p id="stories-title" class="stories__sub"><b>How the tools get built, one decision at a time.</b> Each note takes a single decision from a build that runs, explains it in plain language, and links to the working demo so you can check.</p>
+      <h1 id="stories-h1" class="stories__h1">Journal <span>Stories about how Texas is building it better.</span></h1>
+      <p id="stories-title" class="stories__sub">We build for the people big tech overlooks. Here&#x27;s what we see, what we&#x27;re building, and what we&#x27;re learning along the way.</p>
     </div>
     <div class="stories__rail">
       <button type="button" class="stories__btn stories__btn--prev" data-dir="-1" aria-label="Previous stories" hidden>←</button>
@@ -191,6 +191,33 @@
         slideTo(track.scrollLeft + stepW * n * Number(b.dataset.dir));
       });
     });
+    // Desktop: click-and-drag the rail with a mouse; glide to the nearest phone on release.
+    var down = null, moved = false;
+    function nearest() {
+      var card = track.querySelector('.frame');
+      var gap = parseFloat(getComputedStyle(track).columnGap) || 40;
+      var w = card ? card.getBoundingClientRect().width + gap : 1;
+      return Math.round(track.scrollLeft / w) * w;
+    }
+    track.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      if (anim) { cancelAnimationFrame(anim); anim = null; }
+      down = { x: e.clientX, left: track.scrollLeft }; moved = false;
+    });
+    window.addEventListener('pointermove', function (e) {
+      if (!down) return;
+      var dx = e.clientX - down.x;
+      if (!moved && Math.abs(dx) > 5) { moved = true; track.classList.add('is-dragging'); }
+      if (moved) track.scrollLeft = down.left - dx;
+    });
+    window.addEventListener('pointerup', function () {
+      if (!down) return;
+      down = null;
+      if (moved) { track.classList.remove('is-dragging'); slideTo(nearest()); }
+    });
+    // A drag is not a click: don't open the story you let go over.
+    track.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+    track.addEventListener('dragstart', function (e) { e.preventDefault(); });
     track.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
     update();
