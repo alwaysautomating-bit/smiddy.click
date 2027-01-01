@@ -46,6 +46,10 @@ Open a template in a browser and print it, or save it as PDF, with margins set t
 
 The live example is `site/work/cmmc-controls.html` and `site/journal/is-noble-usage-allowed.html`.
 
+### Sign-off
+
+`sign-off.html` is the regular closing for Journal articles: the short answer to "what's the ROI on AI," with a link to the full answer in `site/journal/ramp-case-study.html#numbers`.
+
 ## Open items
 
 - **GET IN TOUCH** buttons point at `#contact` and are marked `TODO`. They need a real destination, such as a `mailto:` address or a booking link.
