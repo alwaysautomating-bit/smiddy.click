@@ -1906,3 +1906,6 @@ a { color: var(--link); }
 .demos--lead .demo__screen { box-shadow: 0 0 0 1px var(--rule); }
 .demos--more .project__name { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2; }
 .nowrap { white-space: nowrap; }
+
+/* Three lead projects (2027-01-02) */
+@media (min-width: 1101px) { .demos--lead { grid-template-columns: repeat(3, 1fr); gap: 40px 28px; } .demos--lead .project__name { font-size: 24px; } }
