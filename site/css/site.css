@@ -1919,3 +1919,15 @@ a { color: var(--link); }
 .taste__tag { display: block; margin-bottom: 4px; font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--ink-500); }
 .taste__tag--yes { color: var(--blue); }
 @media (max-width: 760px) { .taste__pair { grid-template-columns: 1fr; } }
+
+/* Strategy engine (2027-01-02) */
+.engine { padding-top: var(--section); }
+.engine__receipt { max-width: 720px; margin: 36px 0 56px; padding: 28px 32px; background: var(--dark-bg); color: #F1F0E9; }
+.engine__label { margin: 0 0 14px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.14em; color: #C3C3BD; }
+.engine__copy { margin: 0 0 20px; font-size: 22px; font-weight: 600; line-height: 1.35; }
+.engine__receipt ul { list-style: none; margin: 0; padding: 0; }
+.engine__receipt li { display: grid; grid-template-columns: 140px 1fr; padding: 10px 0; border-top: 1px solid var(--dark-rule); font-size: 15.5px; color: #C3C3BD; }
+.engine__receipt li span { font-family: var(--mono); font-size: 14px; color: #F1F0E9; }
+.engine__score { margin: 0; padding-top: 16px; border-top: 1px solid var(--dark-rule); font-size: 17px; }
+.engine__credit { margin: 32px 0 0; font-size: 14.5px; line-height: 1.6; color: var(--ink-600); max-width: 64ch; }
+@media (max-width: 760px) { .engine__receipt { padding: 24px 20px; } .engine__receipt li { grid-template-columns: 116px 1fr; } }
