@@ -31,7 +31,7 @@ Each demo page lists what is built and what is not yet.
 
 - [Approach](https://bluedotdallas.com/approach.html): how Blue Dot works and what it is not.
 - [The founder journey](https://bluedotdallas.com/founder.html): from wealth management and accounting operations to building the tools.
-- [Journal](https://bluedotdallas.com/journal/index.html): Build Notes (one decision at a time from builds that run: approval vs. payment, stating gaps instead of filling them, phone verification before payment, why AI is not evidence, how Secure-CMMC started, why the founder started building, how a map of notes led to turning expert know-how into code), case studies of how other companies use AI (Ramp is the first) and The Texas Address (Texas technology history).
+- [Journal](https://bluedotdallas.com/journal/index.html): Build Notes (one decision at a time from builds that run: approval vs. payment, stating gaps instead of filling them, phone verification before payment, why AI is not evidence, how Secure-CMMC started, why the founder started building), case studies of how other companies use AI (Ramp is the first) and The Texas Address (Texas technology history).
 
 ## Contact
 
